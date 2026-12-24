@@ -279,6 +279,7 @@ struct PhotoItem: Identifiable {
     var bytes = 0
     var thumb: NSImage?
     var status: Status = .pending
+    var warning: String? = nil            // aucun sujet / visage, poids maximal non atteint
     var cropRect: NormRect?                  // cadrage propre à cette photo (recadrage manuel)
     var name: String { url.lastPathComponent }
 }

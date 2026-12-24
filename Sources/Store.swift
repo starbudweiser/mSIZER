@@ -228,6 +228,7 @@ final class Store: ObservableObject {
                         let st = Store.shared
                         if let k = st.items.firstIndex(where: { $0.id == id }) {
                             st.items[k].status = r.error.map { .failed($0) } ?? .done(bytes: r.bytesOut)
+                            st.items[k].warning = r.note
                         }
                         st.progress = frac
                     }

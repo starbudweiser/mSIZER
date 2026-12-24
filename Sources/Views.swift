@@ -371,6 +371,9 @@ struct PhotoRow: View {
                 case .done(let b): Text("✓ \(L.t("st.done")) · \(Format.bytes(b))").socle(Socle.T.meta).foregroundStyle(Socle.C.success).lineLimit(1)
                 case .failed(let e): Text("✕ \(e)").socle(Socle.T.meta).foregroundStyle(Socle.C.danger).lineLimit(1).help(e)
                 }
+                if case .done = item.status, let w = item.warning {
+                    Text(w).socle(Socle.T.meta).foregroundStyle(Socle.C.warning).lineLimit(2).help(w)
+                }
             }
             Spacer(minLength: 0)
             if hover && !store.processing {
