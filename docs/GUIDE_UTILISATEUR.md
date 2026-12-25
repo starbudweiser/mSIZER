@@ -72,7 +72,7 @@ Le sujet est détecté par Vision d'Apple, sans téléchargement. Le fond devien
 
 ![Cartes de sortie](img/sortie-fr.png)
 
-Pendant le lot, la barre du bas affiche la progression et permet d'annuler. À la fin : nombre de photos, durée, poids avant et après, et « Afficher dans le Finder ».
+Pendant le lot, la barre du bas affiche la progression et permet d'annuler. À la fin : nombre de photos, durée, poids avant et après, et « Afficher dans le Finder ». Après le traitement, un avertissement s'affiche sous chaque photo concernée : aucun sujet détecté (fond conservé), aucun visage détecté (cadrage normal) ou poids maximal non atteint.
 
 ## 6. RAW vers DNG
 

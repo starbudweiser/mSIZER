@@ -72,7 +72,7 @@ Apple Vision detects the subject, with nothing to download. The background becom
 
 ![Output cards](img/sortie-en.png)
 
-While a batch runs, the bottom bar shows progress and lets you cancel. When done: number of photos, time, weight before and after, and "Show in Finder".
+While a batch runs, the bottom bar shows progress and lets you cancel. When done: number of photos, time, weight before and after, and "Show in Finder". After processing, a warning appears under each photo concerned: no subject detected (background kept), no face detected (normal crop) or maximum size not reached.
 
 ## 6. RAW to DNG
 

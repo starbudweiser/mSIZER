@@ -110,8 +110,8 @@ d.add(title(S3, ("Cartes de sortie", "Output cards")) +
       S3)
 
 d.add(title(S3, ("Lancer le lot", "Running the batch")) +
-      text("La barre du bas montre la progression et permet d'annuler. À la fin, elle indique le nombre de photos, la durée et le poids avant et après ; « Afficher dans le Finder » ouvre le résultat. Une photo en échec affiche son message dans la liste. Les photos sont traitées en parallèle sur les cœurs performance.",
-           "The bottom bar shows progress and lets you cancel. When done it gives the number of photos, the time and the weight before and after; “Show in Finder” opens the result. A failed photo shows its message in the list. Photos are processed in parallel on the performance cores.", tags=True) +
+      text("La barre du bas montre la progression et permet d'annuler. À la fin, elle indique le nombre de photos, la durée et le poids avant et après ; « Afficher dans le Finder » ouvre le résultat. Une photo en échec affiche son message dans la liste ; un avertissement s'affiche aussi sous chaque photo concernée (aucun sujet, aucun visage, poids maximal non atteint). Les photos sont traitées en parallèle sur les cœurs performance.",
+           "The bottom bar shows progress and lets you cancel. When done it gives the number of photos, the time and the weight before and after; “Show in Finder” opens the result. A failed photo shows its message in the list; a warning also appears under each photo concerned (no subject, no face, maximum size not reached). Photos are processed in parallel on the performance cores.", tags=True) +
       shot("traite", ("Lot terminé : chaque photo porte son nouveau poids.", "Batch done: each photo shows its new weight."), width="92%"),
       S3)
 
